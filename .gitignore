@@ -1,0 +1,362 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# IDE specific files
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Eclipse
+.project
+.pydevproject
+.settings/
+
+# Vim
+*.swp
+*.swo
+*~
+.~*
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+*.part
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+wal_node_*.log
+
+# Log files
+*.log
+logs/
+*.pid
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Output directories
+output/
+results/
+reports/
+
+# WAL files (Write-Ahead Log)
+wal_node_*.log
+*.wal
+
+# Data files
+data/
+*.data
+*.dat
+
+# Configuration files with sensitive data
+config.local.py
+secrets.py
+*.key
+*.pem
+*.crt
+
+# Performance profiling
+*.prof
+*.lprof
+*.pstats
+
+# Test artifacts
+test_output/
+test_results/
+.pytest_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Dependencies
+requirements.txt  # Si quieres mantenerlo en el repo, no lo ignores
+# Si prefieres no trackear requirements.txt, descomenta la línea:
+# requirements.txt
+
+# Local development settings
+.env.local
+.env.development
+.env.test
+.env.production
+
+# VS Code specific
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# PyCharm specific
+.idea/vcs.xml
+.idea/misc.xml
+.idea/modules.xml
+.idea/inspectionProfiles/
+.idea/workspace.xml
+
+# Node modules (if using any JavaScript frontend)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# Virtual environment (venv)
+venv/
+env/
+ENV/
+.venv/
+
+# Python virtual environment
+lib64/
+lib/
+include/
+bin/
+share/
+pyvenv.cfg
+pip-selfcheck.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# MacOS specific
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux specific
+.directory
+*.part
+
+# Windows specific
+desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Project specific
+# RTDB specific ignores
+*.pid
+*.metrics
+*.heartbeat
+cluster_state.json
+replication_lag.json
+
+# Temporary test databases
+test_*.db
+test_*.sqlite
+temp_*.db
+
+# Logs from demo runs
+demo_output.log
+system_metrics.log
+
+# Backup files created by the system
+*.backup
+*.old
+*.orig
+*~
+
+# Exclude large binary files (if any)
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+*.exe
+*.dylib
+
+# Exclude system files
+*.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Exclude editor configs (optional, keep if needed)
+.editorconfig
+*.swp
+*.swo
+*~

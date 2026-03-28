@@ -1,0 +1,5 @@
+# Dependencias del proyecto
+# Instalar con: pip install -r requirements.txt
+
+# No se requieren dependencias externas para el núcleo
+# Python 3.11+ con librería estándar es suficiente
